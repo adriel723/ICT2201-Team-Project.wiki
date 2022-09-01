@@ -1,8 +1,8 @@
 Software Engineering Team Member Roles assigned for each group member:
-Adriel Koh: Team Lead
-He Haiqi: Tech Lead
-Adrian Ng: Full Stack Dev
-Shathiya: QA Engineer
+1. Adriel Koh: Team Lead
+2. He Haiqi: Tech Lead
+3. Adrian Ng: Full Stack Dev
+4. Shathiya: QA Engineer
 
 Introduction:
 
